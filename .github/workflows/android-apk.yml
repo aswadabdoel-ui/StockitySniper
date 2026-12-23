@@ -11,6 +11,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Extract Android project
+        run: |
+          unzip -o SNIPER_AUTO_M1_ANDROID_CAPTURE_TEST.zip -d android-project
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
